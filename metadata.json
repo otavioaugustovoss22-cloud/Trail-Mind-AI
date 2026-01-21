@@ -1,0 +1,7 @@
+{
+  "name": "TrailMind AI",
+  "description": "Seu guia de trilhas com IA. Encontre, planeje e explore as melhores aventuras na natureza com segurança.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
